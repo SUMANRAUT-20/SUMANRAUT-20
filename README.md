@@ -1,4 +1,8 @@
-## Hi there 👋
+👨**自己紹介**
+こんにちは！
+私はIT分野に興味を持ち、ソフトウェア開発や技術学習に取り組んでいる学生です。
+現在、スキル向上と実務に近い経験を積むことを目標にしています。
+
 
 <!--
 **SUMANRAUT-20/SUMANRAUT-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
